@@ -84,7 +84,7 @@ app.get('/dividir', (req, res) => {
 
 // Definimos una ruta "mensaje" (/)
 app.get('/mensaje', (req, res) => {
-  res.send('Este es una version nueva para comprobar que funciona el despliegue continuo.');
+  res.send('Esto es una prueba para ver que se DESPLIEGA sólo el servidor y no la app completa.');
 });
 
 // Ponemos el servidor a "escuchar" en el puerto definido
